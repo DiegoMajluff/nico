@@ -1,6 +1,6 @@
 # 🐧 Nico v2.1.0 - Intérprete Educativo de Scripting en Español
 
-Nico es un lenguaje de programación interpretado y 100% en español, diseñado para aprender conceptos fundamentales de programación sin barreras de idioma. Con un solo binario y sin dependencias externas, incluye soporte nativo para hardware (GPIO/PWM), bases de datos SQLite, servidor web integrado, gráficos ASCII y un **motor lógico estilo Prolog**.
+Nico es un lenguaje de programación interpretado y 100% en español, diseñado para aprender conceptos fundamentales de programación sin barreras de idioma. Con un solo binario y sin dependencias externas, incluye soporte nativo para hardware (GPIO/PWM), bases de datos SQLite, servidor web integrado, gráficos ASCII y un **motor lógico estilo Prolog**. El nombre del lenguaje se debe al diminutivo del nombre de mi hijo.
 
 ## ✨ Características Principales
 
